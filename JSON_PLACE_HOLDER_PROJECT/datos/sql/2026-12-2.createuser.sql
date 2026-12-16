@@ -1,0 +1,6 @@
+USE PROYECTO_DOS;
+CREATE USER 'jdurrutiap'@'localhost' IDENTIFIED BY 'jdurrutiap';
+
+GRANT ALL PRIVILEGES ON PROYECTO_DOS TO 'jdurrutiap'@'localhost'
+
+FLUSH PRIVILEGES
